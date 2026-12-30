@@ -21,7 +21,6 @@ public:
     }
     ListNode* mergeKLists(vector<ListNode*>& lists) {
         if(lists.empty()) return NULL;
-        if(lists.size()==1) return lists[0];
         ListNode* d = lists[0];
         for(int i=1 ; i<lists.size() ; i++){
             d= mergeTwoLists(d,lists[i]);
